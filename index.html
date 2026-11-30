@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YASEN // SEC — Software Engineer & Security Researcher</title>
+  <title>YASEN // SEC — Web Developer, Full-Stack & Security Engineer</title>
 
   <!-- Search & Social Preview -->
-  <meta name="description" content="Yasen Khaled (@YasenK90) — Software Engineer & Application Security Researcher building autonomous pentesting agents, AI security tooling, and privacy-first Android apps." />
+  <meta name="description" content="Yasen Khaled (@YasenK90) — web developer and software engineer building frontend interfaces, full-stack products, and security tooling: autonomous pentesting agents, AI research tools, and privacy-first Android apps." />
   <link rel="canonical" href="https://yasen.my.id/" />
   <meta name="theme-color" content="#0B0908" />
 
@@ -16,17 +16,17 @@
   <link rel="manifest" href="/site.webmanifest" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="YASEN // SEC" />
-  <meta property="og:title" content="YASEN // SEC — Software Engineer & Security Researcher" />
-  <meta property="og:description" content="Yasen Khaled (@YasenK90) — Software Engineer & Application Security Researcher building autonomous pentesting agents, AI security tooling, and privacy-first Android apps." />
+  <meta property="og:title" content="YASEN // SEC — Web Developer, Full-Stack & Security Engineer" />
+  <meta property="og:description" content="Yasen Khaled (@YasenK90) — web developer and software engineer building frontend interfaces, full-stack products, and security tooling: autonomous pentesting agents, AI research tools, and privacy-first Android apps." />
   <meta property="og:url" content="https://yasen.my.id/" />
   <meta property="og:image" content="https://yasen.my.id/og-image.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="YASEN // SEC — Forging Resilient Systems. Stress-Testing Every Layer." />
+  <meta property="og:image:alt" content="YASEN // SEC — Building for the Web. Hardened by Default." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="YASEN // SEC — Software Engineer & Security Researcher" />
-  <meta name="twitter:description" content="Yasen Khaled (@YasenK90) — Software Engineer & Application Security Researcher building autonomous pentesting agents, AI security tooling, and privacy-first Android apps." />
+  <meta name="twitter:title" content="YASEN // SEC — Web Developer, Full-Stack & Security Engineer" />
+  <meta name="twitter:description" content="Yasen Khaled (@YasenK90) — web developer and software engineer building frontend interfaces, full-stack products, and security tooling: autonomous pentesting agents, AI research tools, and privacy-first Android apps." />
   <meta name="twitter:image" content="https://yasen.my.id/og-image.jpg" />
   
   <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
@@ -184,6 +184,49 @@
       background: #FF4D00;
     }
 
+    /* Project screenshot frames (images land in assets/shots/<slug>.jpg) */
+    .shot-frame {
+      border: 1px solid #29221E;
+      border-radius: 0.6rem;
+      overflow: hidden;
+      background: #0B0908;
+      margin-bottom: 1.25rem;
+      transition: border-color 200ms ease;
+    }
+    .ember-card:hover .shot-frame { border-color: rgba(255, 77, 0, 0.45); }
+    .shot-bar {
+      display: flex; align-items: center; gap: 0.5rem;
+      padding: 0.4rem 0.65rem;
+      background: #161311; border-bottom: 1px solid #29221E;
+    }
+    .shot-dots { display: inline-flex; gap: 4px; flex: none; }
+    .shot-dots i { width: 6px; height: 6px; border-radius: 999px; background: #3A312B; }
+    .shot-dots i:first-child { background: #43302a; }
+    .shot-url {
+      font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.04em;
+      color: #8C827A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .shot-body {
+      position: relative; aspect-ratio: 16 / 10;
+      display: flex; align-items: center; justify-content: center;
+      background-color: #0E0B0A;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .shot-body img {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; display: block;
+    }
+    .shot-ph {
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+      padding: 0.4rem 0.7rem; border: 1px dashed #332A25; border-radius: 0.375rem;
+      font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 0.16em;
+      color: #8C827A; text-align: center; background: rgba(11, 9, 8, 0.6);
+    }
+    .shot-ph em { font-style: normal; font-size: 8.5px; letter-spacing: 0.1em; color: #5E554E; }
+
     /* Subtle pulse for status beacon */
     @keyframes emberPulse {
       0%, 100% {
@@ -216,8 +259,8 @@
 
       <!-- Navigation Links -->
       <nav class="hidden md:flex items-center gap-8 font-mono text-xs tracking-wide text-soot">
-        <a href="#projects" class="hover:text-whiteAsh transition-colors">01. REPOSITORIES</a>
-        <a href="#web-design" class="hover:text-whiteAsh transition-colors">02. WEB DESIGN</a>
+        <a href="#web-design" class="hover:text-whiteAsh transition-colors">01. WEB DESIGN</a>
+        <a href="#projects" class="hover:text-whiteAsh transition-colors">02. REPOSITORIES</a>
         <a href="#arsenal" class="hover:text-whiteAsh transition-colors">03. ARSENAL</a>
         <a href="#terminal" class="hover:text-whiteAsh transition-colors">04. SHELL</a>
       </nav>
@@ -267,30 +310,30 @@
         <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-ash/90 border border-char mb-7 backdrop-blur-sm">
           <span class="w-2 h-2 rounded-full bg-ember beacon-pulse"></span>
           <span class="font-mono text-xs text-whiteAsh/90 tracking-wide">
-            SYSTEMS ENGINEER &amp; OFFENSIVE SECURITY RESEARCHER
+            WEB DEVELOPER &bull; FULL-STACK &bull; SECURITY
           </span>
         </div>
 
         <!-- Display Headline -->
         <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-whiteAsh leading-[1.06] mb-6">
-          Forging Resilient Systems.<br />
-          <span class="text-molten">Stress-Testing Every Layer.</span>
+          Building for the Web.<br />
+          <span class="text-molten">Hardened by Default.</span>
         </h1>
 
         <!-- Subheadline -->
         <p class="text-base sm:text-lg text-soot leading-relaxed max-w-2xl mb-9">
-          I&rsquo;m <span class="text-whiteAsh font-medium">Yasen Khaled</span> (<span class="font-mono text-sm text-moltenGold">@YasenK90</span>) &mdash; building autonomous pentesting agents, AI-driven security research tools, and privacy-first Android apps engineered to survive hostile environments.
+          I&rsquo;m <span class="text-whiteAsh font-medium">Yasen Khaled</span> (<span class="font-mono text-sm text-moltenGold">@YasenK90</span>) &mdash; a web developer and software engineer. I build frontend interfaces and full-stack products, then stress-test the systems underneath: security tooling, autonomous pentesting agents, and privacy-first Android apps.
         </p>
 
         <!-- Primary & Secondary CTAs -->
         <div class="flex flex-wrap items-center gap-4">
-          <a href="#projects" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-ember to-[#FF6A00] text-whiteAsh font-mono text-xs sm:text-sm font-semibold tracking-wide shadow-ember-btn hover:brightness-110 transition-all">
-            <span>EXPLORE REPOSITORIES</span>
+          <a href="#web-design" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-ember to-[#FF6A00] text-whiteAsh font-mono text-xs sm:text-sm font-semibold tracking-wide shadow-ember-btn hover:brightness-110 transition-all">
+            <span>VIEW THE NINE BUILDS</span>
             <span>&darr;</span>
           </a>
-          <a href="#terminal" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-ash/90 hover:bg-ashLight border border-char hover:border-ember text-whiteAsh font-mono text-xs sm:text-sm transition-all">
+          <a href="#projects" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-ash/90 hover:bg-ashLight border border-char hover:border-ember text-whiteAsh font-mono text-xs sm:text-sm transition-all">
             <span class="text-ember">&gt;_</span>
-            <span>OPEN SHELL</span>
+            <span>EXPLORE REPOSITORIES</span>
           </a>
         </div>
 
@@ -302,12 +345,509 @@
     </div>
   </section>
 
+  <!-- Web Design / Concept Builds -->
+  <section id="web-design" class="relative py-24 sm:py-28 border-b border-char">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-14">
+        <div>
+          <span class="font-mono text-xs text-ember tracking-widest uppercase block mb-2">// 01. WEB DESIGN</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-whiteAsh">
+            Nine Builds, Designed &amp; Shipped
+          </h2>
+          <p class="text-sm text-soot leading-relaxed max-w-xl mt-3">
+            Nine live builds &mdash; editorial sites, security dashboards, and product surfaces, shipped end to end.
+          </p>
+        </div>
+        <a href="https://github.com/YasenK90?tab=repositories" target="_blank" rel="noreferrer" class="font-mono text-xs text-soot hover:text-moltenGold transition-colors">
+          github.com/YasenK90 &nearr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Web Card 1: obsidian-security -->
+        <article data-project="obsidian-security" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="obsidian-security">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/obsidian-security</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 01</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-ember">
+                ATTACK SURFACE &bull; DASHBOARD
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Obsidian Security
+              </h3>
+              <span data-repo-meta="obsidian-security" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/obsidian-security</div>
+            <p data-repo-desc="obsidian-security" class="text-sm text-soot leading-relaxed mb-6">
+              External attack surface monitoring concept &mdash; a dark editorial portfolio piece with an interactive security-dashboard demo. All data is fictional.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="obsidian-security" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">HTML</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Dashboard UI</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Concept Site</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasenk90.github.io/obsidian-security/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/obsidian-security" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Web Card 2: offscript-academy -->
+        <article data-project="offscript-academy" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="offscript-academy">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/offscript-academy</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 02</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
+                EDTECH &bull; EDITORIAL UI
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Offscript Academy
+              </h3>
+              <span data-repo-meta="offscript-academy" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/offscript-academy</div>
+            <p data-repo-desc="offscript-academy" class="text-sm text-soot leading-relaxed mb-6">
+              Dark editorial course site for a fictional creative-technology academy &mdash; searchable catalog, course detail views, application flow, and learner stories.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="offscript-academy" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vanilla JS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Editorial UI</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasenk90.github.io/offscript-academy/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/offscript-academy" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Web Card 3: northstar-travel -->
+        <article data-project="northstar-travel" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="northstar-travel">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/northstar-travel</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 03</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
+                WEB APPLICATION &bull; BOOKING &amp; UI
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Northstar Travel
+              </h3>
+              <span data-repo-meta="northstar-travel" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/northstar-travel</div>
+            <p data-repo-desc="northstar-travel" class="text-sm text-soot leading-relaxed mb-6">
+              Modern travel discovery and itinerary showcase platform featuring curated destinations, responsive layouts, and seamless trip planning UX.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="northstar-travel" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">JavaScript</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">HTML5</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS3</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">UI/UX</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasenk90.github.io/northstar-travel/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/northstar-travel" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Web Card 4: aurum-house -->
+        <article data-project="aurum-house" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="aurum-house">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/aurum-house</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 04</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-moltenGold">
+                BOUTIQUE HOTEL &bull; BOOKING UI
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Aurum House
+              </h3>
+              <span data-repo-meta="aurum-house" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/aurum-house</div>
+            <p data-repo-desc="aurum-house" class="text-sm text-soot leading-relaxed mb-6">
+              Boutique-hotel portfolio piece with editorial typography, a restrained gold-on-charcoal palette, real-feeling copy, and a working booking-request modal.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="aurum-house" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Booking UI</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasen.my.id/aurum-house/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/aurum-house" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Web Card 5: stillform-gallery -->
+        <article data-project="stillform-gallery" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="stillform-gallery">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/stillform-gallery</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 05</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-ember">
+                ART GALLERY &bull; EDITORIAL
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Stillform Gallery
+              </h3>
+              <span data-repo-meta="stillform-gallery" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/stillform-gallery</div>
+            <p data-repo-desc="stillform-gallery" class="text-sm text-soot leading-relaxed mb-6">
+              Dark museum-drama concept site for a fictional London contemporary art gallery &mdash; oversized editorial type, spotlight gradients, an exhibition switcher, and artwork detail modals.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="stillform-gallery" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Motion</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasen.my.id/stillform-gallery/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/stillform-gallery" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article data-project="relay-ops-dashboard" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="relay-ops-dashboard">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/relay-ops-dashboard</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 06</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-moltenGold">
+                MISSION-CONTROL &bull; DASHBOARD
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Relay Ops Dashboard
+              </h3>
+              <span data-repo-meta="relay-ops-dashboard" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/relay-ops-dashboard</div>
+            <p data-repo-desc="relay-ops-dashboard" class="text-sm text-soot leading-relaxed mb-6">
+              Premium dark mission-control dashboard concept &mdash; single-file HTML/CSS/vanilla JS with a &#8984;K filter, workflow toggles, a create-workflow modal, and live chart ranges.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="relay-ops-dashboard" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">HTML</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vanilla JS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Dashboard UI</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasen.my.id/relay-ops-dashboard/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/relay-ops-dashboard" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article data-project="aether-studio" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="aether-studio">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/aether-studio</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 07</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
+                ARCHITECTURE &bull; EDITORIAL
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Aether Studio
+              </h3>
+              <span data-repo-meta="aether-studio" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/aether-studio</div>
+            <p data-repo-desc="aether-studio" class="text-sm text-soot leading-relaxed mb-6">
+              Editorial architecture and interior-design studio demo &mdash; quiet luxury, material, light, and restraint expressed through a calm typographic system and full-bleed photography.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="aether-studio" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Framer Motion</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasen.my.id/aether-studio/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/aether-studio" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article data-project="blackline-motoring" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="blackline-motoring">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/blackline-motoring</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 08</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
+                AUTOMOTIVE &bull; CINEMATIC
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Blackline Motoring
+              </h3>
+              <span data-repo-meta="blackline-motoring" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/blackline-motoring</div>
+            <p data-repo-desc="blackline-motoring" class="text-sm text-soot leading-relaxed mb-6">
+              Cinematic luxury automotive dealership portfolio &mdash; vehicle-switcher hero transitions, an interactive collection, scroll reveals, and a private-viewing booking modal.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="blackline-motoring" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Motion</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasen.my.id/blackline-motoring/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/blackline-motoring" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article data-project="afterglow-festival" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
+          <div class="relative z-10">
+
+            <figure class="shot-frame" data-shot="afterglow-festival">
+              <div class="shot-bar">
+                <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="shot-url">yasen.my.id/afterglow-festival</span>
+              </div>
+              <div class="shot-body">
+                <span class="shot-ph">SCREENSHOT PENDING<em>1600 &times; 1000</em></span>
+              </div>
+            </figure>
+            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 09</span>
+              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-ember">
+                FESTIVAL &bull; MOTION
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
+                Afterglow Festival
+              </h3>
+              <span data-repo-meta="afterglow-festival" class="font-mono text-[11px] text-soot"></span>
+            </div>
+            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/afterglow-festival</div>
+            <p data-repo-desc="afterglow-festival" class="text-sm text-soot leading-relaxed mb-6">
+              Warm-toned music and arts festival microsite &mdash; animated gradient hero, day-filtered lineup, running schedule, and a ticket-selection modal with calculated totals.
+            </p>
+          </div>
+
+          <div class="relative z-10 pt-5 border-t border-char/80">
+            <div data-repo-tags="afterglow-festival" class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
+              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Motion</span>
+            </div>
+            <div class="flex items-center justify-between font-mono text-xs text-ember">
+              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
+              <span class="flex items-center gap-3">
+                <a href="https://yasen.my.id/afterglow-festival/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  Live &nearr;
+                </a>
+                <a href="https://github.com/YasenK90/afterglow-festival" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
+                  GitHub &nearr;
+                </a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <!-- Featured GitHub Repositories Section -->
   <section id="projects" class="relative py-24 sm:py-28 border-b border-char">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-14">
         <div>
-          <span class="font-mono text-xs text-ember tracking-widest uppercase block mb-2">// 01. FEATURED REPOSITORIES</span>
+          <span class="font-mono text-xs text-ember tracking-widest uppercase block mb-2">// 02. FEATURED REPOSITORIES</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-whiteAsh">
             Forged in Production &amp; Research
           </h2>
@@ -508,413 +1048,6 @@
               <a href="https://github.com/YasenK90/LockedIn" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
                 GitHub &nearr;
               </a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Web Design / Concept Builds -->
-  <section id="web-design" class="relative py-24 sm:py-28 border-b border-char">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-14">
-        <div>
-          <span class="font-mono text-xs text-ember tracking-widest uppercase block mb-2">// 02. WEB DESIGN</span>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-whiteAsh">
-            Interfaces, Designed &amp; Shipped
-          </h2>
-          <p class="text-sm text-soot leading-relaxed max-w-xl mt-3">
-            Live, self-contained builds &mdash; editorial sites, security dashboards, and product surfaces, shipped end to end.
-          </p>
-        </div>
-        <a href="https://github.com/YasenK90?tab=repositories" target="_blank" rel="noreferrer" class="font-mono text-xs text-soot hover:text-moltenGold transition-colors">
-          github.com/YasenK90 &nearr;
-        </a>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-        <!-- Web Card 1: obsidian-security -->
-        <article data-project="obsidian-security" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 01</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-ember">
-                ATTACK SURFACE &bull; DASHBOARD
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Obsidian Security
-              </h3>
-              <span data-repo-meta="obsidian-security" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/obsidian-security</div>
-            <p data-repo-desc="obsidian-security" class="text-sm text-soot leading-relaxed mb-6">
-              External attack surface monitoring concept &mdash; a dark editorial portfolio piece with an interactive security-dashboard demo. All data is fictional.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="obsidian-security" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">HTML</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Dashboard UI</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Concept Site</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasenk90.github.io/obsidian-security/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/obsidian-security" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Web Card 2: offscript-academy -->
-        <article data-project="offscript-academy" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 02</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
-                EDTECH PLATFORM &bull; FULL-STACK
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Offscript Academy
-              </h3>
-              <span data-repo-meta="offscript-academy" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/offscript-academy</div>
-            <p data-repo-desc="offscript-academy" class="text-sm text-soot leading-relaxed mb-6">
-              Interactive learning platform and curriculum hub built for hands-on technical education, structured tracks, and progress tracking.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="offscript-academy" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">TypeScript</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Tailwind CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Full-Stack</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasenk90.github.io/offscript-academy/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/offscript-academy" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Web Card 3: northstar-travel -->
-        <article data-project="northstar-travel" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 03</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
-                WEB APPLICATION &bull; BOOKING &amp; UI
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Northstar Travel
-              </h3>
-              <span data-repo-meta="northstar-travel" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/northstar-travel</div>
-            <p data-repo-desc="northstar-travel" class="text-sm text-soot leading-relaxed mb-6">
-              Modern travel discovery and itinerary showcase platform featuring curated destinations, responsive layouts, and seamless trip planning UX.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="northstar-travel" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">JavaScript</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">HTML5</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS3</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">UI/UX</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasenk90.github.io/northstar-travel/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/northstar-travel" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Web Card 4: aurum-house -->
-        <article data-project="aurum-house" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 04</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-moltenGold">
-                BOUTIQUE HOTEL &bull; BOOKING UI
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Aurum House
-              </h3>
-              <span data-repo-meta="aurum-house" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/aurum-house</div>
-            <p data-repo-desc="aurum-house" class="text-sm text-soot leading-relaxed mb-6">
-              Boutique-hotel portfolio piece with editorial typography, a restrained gold-on-charcoal palette, real-feeling copy, and a working booking-request modal.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="aurum-house" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Booking UI</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasen.my.id/aurum-house/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/aurum-house" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Web Card 5: stillform-gallery -->
-        <article data-project="stillform-gallery" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 05</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-ember">
-                ART GALLERY &bull; EDITORIAL
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Stillform Gallery
-              </h3>
-              <span data-repo-meta="stillform-gallery" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/stillform-gallery</div>
-            <p data-repo-desc="stillform-gallery" class="text-sm text-soot leading-relaxed mb-6">
-              Dark museum-drama concept site for a fictional London contemporary art gallery &mdash; oversized editorial type, spotlight gradients, an exhibition switcher, and artwork detail modals.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="stillform-gallery" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Motion</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasen.my.id/stillform-gallery/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/stillform-gallery" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <article data-project="relay-ops-dashboard" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 06</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-moltenGold">
-                MISSION-CONTROL &bull; DASHBOARD
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Relay Ops Dashboard
-              </h3>
-              <span data-repo-meta="relay-ops-dashboard" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/relay-ops-dashboard</div>
-            <p data-repo-desc="relay-ops-dashboard" class="text-sm text-soot leading-relaxed mb-6">
-              Premium dark mission-control dashboard concept &mdash; single-file HTML/CSS/vanilla JS with a &#8984;K filter, workflow toggles, a create-workflow modal, and live chart ranges.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="relay-ops-dashboard" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">HTML</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vanilla JS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Dashboard UI</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasen.my.id/relay-ops-dashboard/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/relay-ops-dashboard" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <article data-project="aether-studio" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 07</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
-                ARCHITECTURE &bull; EDITORIAL
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Aether Studio
-              </h3>
-              <span data-repo-meta="aether-studio" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/aether-studio</div>
-            <p data-repo-desc="aether-studio" class="text-sm text-soot leading-relaxed mb-6">
-              Editorial architecture and interior-design studio demo &mdash; quiet luxury, material, light, and restraint expressed through a calm typographic system and full-bleed photography.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="aether-studio" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Framer Motion</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasen.my.id/aether-studio/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/aether-studio" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <article data-project="blackline-motoring" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 08</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-whiteAsh/90">
-                AUTOMOTIVE &bull; CINEMATIC
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Blackline Motoring
-              </h3>
-              <span data-repo-meta="blackline-motoring" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/blackline-motoring</div>
-            <p data-repo-desc="blackline-motoring" class="text-sm text-soot leading-relaxed mb-6">
-              Cinematic luxury automotive dealership portfolio &mdash; vehicle-switcher hero transitions, an interactive collection, scroll reveals, and a private-viewing booking modal.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="blackline-motoring" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Motion</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasen.my.id/blackline-motoring/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/blackline-motoring" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
-            </div>
-          </div>
-        </article>
-
-        <article data-project="afterglow-festival" class="ember-card rounded-xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer group">
-          <div class="relative z-10">
-            <div class="flex flex-col items-start gap-2 mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-              <span class="font-mono text-xs text-soot whitespace-nowrap">WEB // 09</span>
-              <span class="inline-flex max-w-full items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian border border-char font-mono text-[10px] text-ember">
-                FESTIVAL &bull; MOTION
-              </span>
-            </div>
-
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h3 class="font-display text-2xl font-bold text-whiteAsh group-hover:text-moltenGold transition-colors">
-                Afterglow Festival
-              </h3>
-              <span data-repo-meta="afterglow-festival" class="font-mono text-[11px] text-soot"></span>
-            </div>
-            <div class="font-mono text-[11px] text-ember/90 mb-3">YasenK90/afterglow-festival</div>
-            <p data-repo-desc="afterglow-festival" class="text-sm text-soot leading-relaxed mb-6">
-              Warm-toned music and arts festival microsite &mdash; animated gradient hero, day-filtered lineup, running schedule, and a ticket-selection modal with calculated totals.
-            </p>
-          </div>
-
-          <div class="relative z-10 pt-5 border-t border-char/80">
-            <div data-repo-tags="afterglow-festival" class="flex flex-wrap gap-1.5 mb-4">
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">React</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Vite</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">CSS</span>
-              <span class="px-2 py-0.5 rounded bg-obsidian border border-char font-mono text-[11px] text-whiteAsh/80">Motion</span>
-            </div>
-            <div class="flex items-center justify-between font-mono text-xs text-ember">
-              <span class="group-hover:translate-x-1 transition-transform">Inspect Architecture &rarr;</span>
-              <span class="flex items-center gap-3">
-                <a href="https://yasen.my.id/afterglow-festival/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-moltenGold hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  Live &nearr;
-                </a>
-                <a href="https://github.com/YasenK90/afterglow-festival" target="_blank" rel="noreferrer" onclick="event.stopPropagation()" class="text-soot hover:text-whiteAsh underline decoration-char hover:decoration-ember transition-colors">
-                  GitHub &nearr;
-                </a>
-              </span>
             </div>
           </div>
         </article>
@@ -1136,11 +1269,12 @@
             <a id="modalRepoLink" href="https://github.com/YasenK90" target="_blank" rel="noreferrer" class="px-4 py-2 rounded-lg bg-obsidian hover:bg-ashLight border border-char hover:border-ember font-mono text-xs text-whiteAsh transition-colors">
               View on GitHub &nearr;
             </a>
-            <button id="modalActionBtn" class="px-4 py-2 rounded-lg bg-ember hover:bg-[#FF5E1A] font-mono text-xs font-semibold text-whiteAsh transition-colors">
+            <button id="modalActionBtn" type="button" class="px-4 py-2 rounded-lg bg-ember hover:bg-[#FF5E1A] font-mono text-xs font-semibold text-whiteAsh transition-colors">
               Request Technical Briefing
             </button>
           </div>
         </div>
+        <p id="modalBriefingHint" class="hidden mt-3 font-mono text-[11px] leading-relaxed text-soot" role="status" aria-live="polite"></p>
       </div>
     </div>
   </div>
@@ -2562,17 +2696,17 @@
           tags: ['Python', 'FastAPI', 'Hybrid Search', 'MCP', 'RAG']
         },
         'offscript-academy': {
-          category: 'WEB // 02 — EDTECH PLATFORM • FULL-STACK',
+          category: 'WEB // 02 — EDTECH • EDITORIAL UI',
           title: 'Offscript Academy',
           repoUrl: 'https://github.com/YasenK90/offscript-academy',
-          summary: 'Interactive learning platform and curriculum hub built for hands-on technical education, structured tracks, and progress tracking.',
+          summary: 'Dark editorial course website for a fictional creative-technology academy — "Night Studio" art direction, searchable catalog, course detail views, and an application flow.',
           highlights: [
-            'Component-driven course delivery architecture supporting modular lessons and practical labs.',
-            'Structured learning tracks with persistent milestone and module completion tracking.',
-            'Responsive dark-first reading and code-study interface optimized for long technical sessions.',
-            'Type-safe full-stack data flow built with React and TypeScript.'
+            'Built with Vite, vanilla JavaScript, and hand-written CSS — no React and no UI framework.',
+            'Search and filter across the course catalog with course detail views and a validated application flow.',
+            'Generative CSS/SVG artwork for course and hero visuals keeps the demo asset-light.',
+            'Expandable FAQs, a learner-story carousel, and responsive mobile navigation.'
           ],
-          tags: ['React', 'TypeScript', 'Tailwind CSS', 'Full-Stack']
+          tags: ['Vanilla JS', 'Vite', 'CSS', 'Editorial UI']
         },
         'northstar-travel': {
           category: 'WEB // 03 — WEB APPLICATION • BOOKING & UI',
@@ -2802,29 +2936,44 @@
         if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeProjectModal();
       });
 
-      modalActionBtn.addEventListener('click', () => {
-        const email = 'yasenkhaled32@gmail.com';
-        const originalLabel = modalActionBtn.textContent;
+      const modalBriefingHint = document.getElementById('modalBriefingHint');
 
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(email).catch(() => {});
-        } else {
-          const tempInput = document.createElement('input');
+      modalActionBtn.addEventListener('click', async () => {
+        const email = 'yasenkhaled32@gmail.com';
+        const project = document.getElementById('modalTitle').textContent.trim();
+        const originalLabel = modalActionBtn.textContent;
+        let copied = false;
+
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(email);
+            copied = true;
+          }
+        } catch (err) { copied = false; }
+
+        if (!copied) {
+          const tempInput = document.createElement('textarea');
           tempInput.value = email;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
           document.body.appendChild(tempInput);
           tempInput.select();
-          document.execCommand('copy');
+          try { copied = document.execCommand('copy'); } catch (err) { copied = false; }
           document.body.removeChild(tempInput);
         }
 
-        modalActionBtn.textContent = 'Email Copied ✓';
-        setTimeout(() => {
-          closeProjectModal();
-          const terminalSection = document.getElementById('terminal');
-          terminalSection.scrollIntoView({ behavior: 'smooth' });
-          runTerminalCommand('contact');
-          modalActionBtn.textContent = originalLabel;
-        }, 900);
+        modalBriefingHint.innerHTML = 'Opening your mail app with a drafted request' +
+          (copied ? ' &mdash; address copied to clipboard.' : '.') +
+          ' If nothing opened, email <a class="text-moltenGold underline decoration-char hover:decoration-ember" href="mailto:' + email + '">' + email + '</a>.';
+        modalBriefingHint.classList.remove('hidden');
+
+        const subject = encodeURIComponent('Technical Briefing Request — ' + project);
+        const body = encodeURIComponent('Hi Yasen,\n\nI would like a technical briefing on ' + project + '.\n\nWhat I am evaluating:\n\nTimeline:\n');
+        window.location.href = 'mailto:' + email + '?subject=' + subject + '&body=' + body;
+
+        modalActionBtn.textContent = 'Opening Mail…';
+        setTimeout(() => { modalActionBtn.textContent = originalLabel; }, 2200);
       });
 
       /* =====================================================================
@@ -2836,7 +2985,7 @@
 
       const commandResponses = {
         help: 'Available commands: <span class="text-moltenGold">whoami</span>, <span class="text-moltenGold">projects</span>, <span class="text-moltenGold">skills</span>, <span class="text-moltenGold">contact</span>, <span class="text-moltenGold">clear</span>',
-        whoami: 'Yasen Khaled (<span class="text-moltenGold">@YasenK90</span>) — Software Engineer, Embedded/Systems Builder &amp; Application Security Researcher. GitHub: <span class="text-moltenGold">https://github.com/YasenK90</span>',
+        whoami: 'Yasen Khaled (<span class="text-moltenGold">@YasenK90</span>) — Web Developer &amp; Software Engineer: frontend, full-stack, and security engineering. GitHub: <span class="text-moltenGold">https://github.com/YasenK90</span>',
         projects: '[01] <span class="text-moltenGold">RedDragon</span> (Autonomous AI Pentesting) | [02] <span class="text-moltenGold">raqib</span> (Defacement &amp; Uptime Monitor) | [03] <span class="text-moltenGold">openrag</span> (Bug Bounty RAG Assistant) | [04] <span class="text-moltenGold">afterlater</span> (Android Link Deferral) | [05] <span class="text-moltenGold">LockedIn</span> (Android Focus App) | [06] <span class="text-moltenGold">obsidian-security</span> (Web Design) | [07] <span class="text-moltenGold">offscript-academy</span> (Web Design) | [08] <span class="text-moltenGold">northstar-travel</span> (Web Design) | [09] <span class="text-moltenGold">aurum-house</span> (Web Design) | [10] <span class="text-moltenGold">stillform-gallery</span> (Web Design) | [11] <span class="text-moltenGold">relay-ops-dashboard</span> (Web Design) | [12] <span class="text-moltenGold">aether-studio</span> (Web Design) | [13] <span class="text-moltenGold">blackline-motoring</span> (Web Design) | [14] <span class="text-moltenGold">afterglow-festival</span> (Web Design)',
         skills: 'OFFSEC &amp; ROUTING: Web/API Auditing, Local Proxy Extensions, LLM/API Routing | SYSTEMS &amp; WEB: Node.js, TypeScript, React, Python, Supabase, Redis, AI Pipelines.',
         contact: 'GitHub: <span class="text-moltenGold">https://github.com/YasenK90</span> | Email: <span class="text-moltenGold">yasenkhaled32@gmail.com</span> — Status: <span class="text-ember">OPEN FOR AUDITS &amp; ENGINEERING</span>.'
