@@ -1,0 +1,30 @@
+{
+  "name": "YASEN // SEC — Software Engineer & Security Researcher",
+  "short_name": "YASEN",
+  "description": "Yasen Khaled (@YasenK90) — Software Engineer & Application Security Researcher building autonomous pentesting agents, AI security tooling, and privacy-first Android apps.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0908",
+  "theme_color": "#0B0908",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
